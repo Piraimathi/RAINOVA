@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rainova | Smart Rain Forecast</title>
+    
+    <link rel="icon" type="image/png" href="rainova-logo.png">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+<header class="navbar">
+
+    <a href="#home" class="logo">
+        <img src="rainova-logo.png" alt="RAINOVA Logo">
+    </a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#forecast">Forecast</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <button class="location-btn" id="locationBtn">
+        📍 My Location
+    </button>
+
+</header>
+
+
+    <!-- Main Dashboard -->
+    <main id="home">
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+
+            <p class="subtitle">SMART WEATHER INTELLIGENCE</p>
+
+            <!-- City Search -->
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter your city..."
+                >
+
+                <button id="searchBtn">Search</button>
+
+            </div>
+
+            <h1>
+                Know the rain.<br>
+                Before it arrives.
+            </h1>
+
+            <p class="description">
+                Stay ahead of the weather with intelligent
+                rainfall predictions and hourly forecasts.
+            </p>
+
+        </section>
+
+
+        <!-- Weather Overview -->
+        <section class="weather-overview">
+
+            <div class="weather-card">
+
+                <p>Current Location</p>
+                <h2 id="cityName">Chennai</h2>
+                <p id="weatherStatus">Weather information loading...</p>
+
+            </div>
+
+            <div class="weather-card">
+
+                <p>Temperature</p>
+                <h2 id="temperature">--°C</h2>
+
+            </div>
+
+            <div class="weather-card">
+
+                <p>Rain Probability</p>
+                <h2 id="rainChance">--%</h2>
+
+            </div>
+
+        </section>
+
+
+        <!-- Three-Day Hourly Forecast -->
+        <section class="forecast" id="forecast">
+
+            <h2>Next 3 Days — Hourly Rain Forecast</h2>
+
+            <p>
+                Explore rain chances and expected rainfall hour by hour.
+            </p>
+
+            <!-- Date Selector -->
+            <div class="date-selector" id="dateSelector"></div>
+
+            <!-- Hourly Forecast -->
+            <div class="hourly-container" id="hourlyForecast">
+
+                <p>Select a date to view its hourly forecast.</p>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about">
+
+            <p class="subtitle">ABOUT RAINOVA</p>
+
+            <h2>Weather insights.<br>Smarter decisions.</h2>
+
+            <p class="about-description">
+                RAINOVA is a smart weather forecasting platform
+                designed to help people stay informed about
+                changing weather conditions.
+
+                With real-time weather information, rainfall
+                probabilities and hourly forecasts, RAINOVA
+                helps you plan your day with confidence.
+            </p>
+
+            <div class="about-features">
+
+                <div class="about-card">
+                    <h3>01</h3>
+                    <h4>Live Weather</h4>
+                    <p>Access current weather conditions for your location.</p>
+                </div>
+
+                <div class="about-card">
+                    <h3>02</h3>
+                    <h4>Rain Predictions</h4>
+                    <p>Explore rainfall probabilities and expected rainfall.</p>
+                </div>
+
+                <div class="about-card">
+                    <h3>03</h3>
+                    <h4>Hourly Forecasts</h4>
+                    <p>Plan ahead with detailed hourly weather updates.</p>
+                </div>
+
+            </div>
+
+        </section>
+        <!-- DAILY RAINFALL SUMMARY -->
+<section class="rainfall-summary" id="rainfall-summary">
+
+    <p class="subtitle">RAINFALL INSIGHTS</p>
+
+    <h2>Understand the rain.<br>Plan your next three days.</h2>
+
+    <p class="summary-description">
+        Get a clear overview of expected rainfall and rain
+        probability for the upcoming days.
+    </p>
+
+    <div class="rainfall-cards" id="rainfallCards">
+
+        <div class="rainfall-card">
+            <h3>Day 1</h3>
+            <p>Expected Rainfall</p>
+            <h2>-- mm</h2>
+            <span>Rain Chance: --%</span>
+        </div>
+
+        <div class="rainfall-card">
+            <h3>Day 2</h3>
+            <p>Expected Rainfall</p>
+            <h2>-- mm</h2>
+            <span>Rain Chance: --%</span>
+        </div>
+
+        <div class="rainfall-card">
+            <h3>Day 3</h3>
+            <p>Expected Rainfall</p>
+            <h2>-- mm</h2>
+            <span>Rain Chance: --%</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RAINFALL CHART -->
+<section class="rainfall-chart" id="rainfall-chart">
+
+    <p class="subtitle">RAINFALL ANALYTICS</p>
+
+    <h2>See how the rain unfolds.</h2>
+
+    <p class="chart-description">
+        Compare expected rainfall across the next three days.
+    </p>
+
+    <div class="chart-container">
+        <canvas id="rainfallChart"></canvas>
+    </div>
+
+</section>
+
+
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 RAINOVA. Know the rain. Before it arrives.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
+
